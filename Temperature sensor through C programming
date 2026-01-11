@@ -1,0 +1,15 @@
+#include<stdio.h>
+int main()
+{
+float temperature;
+float HIGH_LIMIT=40.0;
+printf("Enter temperature value: ");
+printf("%f", &temperature);
+if(temperature>HIGH_LIMIT);{
+printf("ALERT: HIGH TEMPERATURE! \n");
+}
+Else(temperature<HIGH_LIMIT);{
+printf("Temperature is Normal! \n");
+}
+return 0;
+}
